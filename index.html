@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project 4 Google API</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Zalando+Sans:ital,wght@0,200..900;1,200..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!--
+      The `defer` attribute causes the script to execute after the full HTML
+      document has been parsed. maps: web components. marker: advance markers, geometry: point-in-polygon -->
+    <script
+      src="https://maps.googleapis.com/maps/api/js?key=AIzaSyA6gODQ8upiFKwe-BdkKHRS48RMw6GB4Jo&libraries=maps,marker,geometry"
+      defer
+    ></script>
+
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Add the map of CSUN. Zoom at 17 to see the buildings. -->
+    <div id="layout">
+      <div id="map">
+        <!-- map-id is set to custom map made in google cloud platform console -->
+        <gmp-map
+          class="csun-map"
+          center="34.2403,-118.5290"
+          zoom="17"
+          map-id="10a76a595f0b3470a064e02b"
+          style="height: 553px; width: 550px"
+        >
+        </gmp-map>
+      </div>
+      <div id="game-hub">
+        <header>
+          <h2>
+            CSUN Map Quiz. Please double click on the map to guess the location.
+          </h2>
+        </header>
+        <div id="q1">
+          <h3 class="question">Where is Chicano House?</h3>
+          <p id="feedback1" class="feedback"></p>
+        </div>
+        <div id="q2">
+          <h3 class="question">Where is the University Library?</h3>
+          <p id="feedback2" class="feedback"></p>
+        </div>
+        <div id="q3">
+          <h3 class="question">Where is Citrus Hall?</h3>
+          <p id="feedback3" class="feedback"></p>
+        </div>
+        <div id="q4">
+          <h3 class="question">Where is Jacaranda Hall?</h3>
+          <p id="feedback4" class="feedback"></p>
+        </div>
+        <div id="q5">
+          <h3 class="question">Where is Live Oak Hall?</h3>
+          <p id="feedback5" class="feedback"></p>
+        </div>
+        <h2 id="summary"></h2>
+      </div>
+    </div>
+
+    <!--
+      The `defer` attribute causes the script to execute after the full HTML
+      document has been parsed. -->
+    <!-- <script
+      src="https://maps.googleapis.com/maps/api/js?key=AIzaSyA6gODQ8upiFKwe-BdkKHRS48RMw6GB4Jo"
+      defer
+    ></script> -->
+
+    <!-- Your web-app is https, so your scripts need to be too -->
+    <script
+      src="https://code.jquery.com/jquery-2.2.1.min.js"
+      integrity="sha256-gvQgAFzTH6trSrAWoH1iPo9Xc96QxSZ3feW6kem+O00="
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

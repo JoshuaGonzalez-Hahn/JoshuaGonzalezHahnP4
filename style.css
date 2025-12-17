@@ -1,0 +1,72 @@
+/* Layout wrapper */
+#layout {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  /* Space between map and game-hub */
+  gap: 25px;
+  padding: 15px;
+  background-color: #831414;
+}
+
+/* Ensure map container fits size */
+#map {
+  /* Prevent map from shrinking */
+  flex-shrink: 0;
+  border: #fdfcfc 3px solid;
+}
+
+/* Game hub styling */
+#game-hub {
+  width: 400px;
+  height: 524px;
+  /* overflow-y: auto; */
+  padding: 16px;
+  background: #f9f9f9;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Make correct answer text turn green */
+.feedback.correct {
+  color: green;
+  font-weight: bold;
+}
+
+/* Make wrong answer text turn red */
+.feedback.wrong {
+  color: red;
+  font-weight: bold;
+}
+
+/* Have intro text stand alone from the questions and answers */
+header {
+  border-bottom: #000 2px solid;
+  margin: 0;
+}
+
+/* Add font to body */
+body {
+  font-family: "Zalando Sans", sans-serif;
+  font-size: 0.9rem;
+  margin: 0;
+  padding: 0;
+}
+
+/* Custom h2 size */
+h2 {
+  font-size: 1.46rem;
+}
+
+div h3 {
+  text-decoration: underline;
+}
+
+/* Adding font to headers */
+h1,
+h2,
+h3 {
+  font-weight: bold;
+  color: #000;
+  font-family: "Space Grotesk", sans-serif;
+}
